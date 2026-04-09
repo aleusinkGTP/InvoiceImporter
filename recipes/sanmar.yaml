@@ -1,0 +1,60 @@
+# recipes/sanmar.yaml
+# ─────────────────────────────────────────────────
+# SanMar Corporation
+# ─────────────────────────────────────────────────
+
+vendor_id: SANMAR                     # Acumatica VendorID - UPDATE THIS
+vendor_name: SanMar Corporation
+coding_mode: line_item                # line_item | invoice_level | inventory_po
+po_matching: false
+po_ref_field: customer_po             # field whose value goes on the bill's PO Ref
+gl_account: "50000"                   # AP expense account - UPDATE THIS
+terms: Net30
+coding_key_fields: [item_number, color]
+
+# How to tell invoice vs credit memo
+doc_type_field: invoice_number        # field to inspect
+doc_type_credit_prefix: "CR-"        # if invoice number starts with this → AP credit memo
+
+# Header field extraction (regex against full page text)
+header_fields:
+  invoice_number:
+    pattern: 'Invoice Number:\s*(\S+)'
+  invoice_date:
+    pattern: 'Invoice Date:\s*([\d/]+)'
+  due_date:
+    pattern: 'Due Date:\s*([\d/]+)'
+  customer_po:
+    pattern: 'Customer PO:\s*(\S+)'
+  sales_order:
+    pattern: 'Sales Order:\s*(\S+)'
+  customer_number:
+    pattern: 'Customer Number:\s*(\S+)'
+
+# Total extraction (last page)
+total_field:
+  pattern: 'Total\s+([\-\d,\.]+)\s*$'
+  page: last
+
+# Line item table extraction
+# SanMar: each line item is its own single-row table (pdfplumber behavior)
+# We collect all tables that have 8 columns and col[0] looks like a warehouse code
+line_items:
+  use_table: true
+  single_row_tables: true            # each table = one item (SanMar layout)
+  expected_col_count: 8
+  col0_pattern: '^DC-'              # warehouse codes start with DC-
+  columns:
+    warehouse:   0
+    item_number: 1
+    description: 2
+    color:       3
+    size:        4
+    quantity:    5
+    unit_price:  6
+    amount:      7
+  skip_if_col0_matches:
+    - "Warehouse"
+    - "Total\ncases"
+    - ""
+  skip_if_amount_empty: true

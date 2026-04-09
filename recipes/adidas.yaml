@@ -1,0 +1,54 @@
+# recipes/adidas.yaml
+# ─────────────────────────────────────────────────
+# adidas America Inc.
+# ─────────────────────────────────────────────────
+
+vendor_id: ADIDAS                     # Acumatica VendorID - UPDATE THIS
+vendor_name: adidas America Inc.
+coding_mode: inventory_po             # line_item | invoice_level | inventory_po
+po_matching: true
+po_ref_field: customer_purchase_order # field whose value goes on the bill's PO Ref
+gl_account: "50000"                   # fallback if no PO found - UPDATE THIS
+terms: Net90
+coding_key_fields: [material_no]
+
+doc_type_field: invoice_number
+doc_type_credit_prefix: null          # adidas doesn't use a credit prefix pattern
+
+# Header field extraction (regex against full page text)
+header_fields:
+  invoice_number:
+    pattern: 'adidas INVOICE NO\.:\s*(\S+)'
+  invoice_date:
+    pattern: 'INVOICE DATE:\s*([\d/]+)'
+  due_date:
+    pattern: 'DUE DATE:\s*([\d/]+)'
+  order_number:
+    pattern: 'adidas ORDER NO\.:\s*(\S+)'
+  customer_purchase_order:
+    pattern: 'CUSTOMER PURCHASE ORDER:\s*(.+?)(?:\n|INCOTERMS)'
+  terms:
+    pattern: 'TERMS:\s*(.+?)(?:\n)'
+
+# Total extraction
+total_field:
+  pattern: 'Net Amount Due:\s*([\d,\.]+)'
+  page: last
+
+# Line item extraction
+# adidas line items are in raw text, not clean tables
+# Use regex against full page text
+line_items:
+  use_table: false
+  use_text_regex: true
+  # Matches: row_num  ordered  shipped  backorder  material_no  descriptions...  unit  list_price  unit_price  total
+  line_pattern: '^\d+\s+(\d+)\s+(\d+)\s+(\S+)\s+(.+?)\s+(PC|EA|PR)\s+([\d.]+)\s+([\d.]+)\s+([\d,]+\.\d{2})$'
+  columns:
+    ordered_qty:   1
+    shipped_qty:   2
+    material_no:   3
+    description:   4
+    unit:          5
+    list_price:    6
+    unit_price:    7
+    total:         8

@@ -1,0 +1,35 @@
+vendor_id: V10201
+vendor_name: Wellington House Inc.
+coding_mode: line_item
+po_matching: false
+po_ref_field: invoice_number
+gl_account: '65400'
+terms: DUERECEIPT
+coding_key_fields: [item_number, color]
+header_fields:
+  invoice_number:
+    pattern: Invoice No:\s*(\S+)
+  invoice_date:
+    pattern: Invoice Date:\s*([\d/]+)
+  due_date:
+    pattern: Payment Date:\s*([\d/]+)
+  customer_number:
+    pattern: 'Customer #\s*\n(\S+)'
+total_field:
+  pattern: Total\s+\$([\d,\.]+)
+  page: last
+line_items:
+  use_table: true
+  header_row_contains: QTY
+  columns:
+    qty_uom: 0
+    mfg: 1
+    item_number: 2
+    color: 3
+    description: 4
+    unit_price: 5
+    amount: 6
+  skip_if_col0_matches:
+  - QTY-U/M
+  - ''
+  skip_if_amount_empty: true

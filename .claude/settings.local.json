@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//p/AndrewLeusink/Dev/Invoice Reader and Importer/**)",
+      "Read(//p/AndrewLeusink/Dev/Invoice Reader and Importer/templates/**)",
+      "Bash(netstat -ano)",
+      "Bash(taskkill //PID 38220 //F)",
+      "Bash(taskkill //PID 11944 //F)",
+      "Bash(taskkill //PID 35740 //F)",
+      "Bash(taskkill:*)",
+      "Bash(python:*)",
+      "Bash(venv/Scripts/python -c \"import openpyxl; print\\('openpyxl ok'\\)\")",
+      "Bash(venv/Scripts/python -c \"import pandas; print\\('pandas ok'\\)\")",
+      "Bash(venv/Scripts/pip install:*)",
+      "Bash(venv/Scripts/python -c \"import openpyxl; print\\('openpyxl', openpyxl.__version__\\)\")",
+      "Bash(venv/Scripts/python -c \"import openpyxl; print\\('ok', openpyxl.__version__\\)\")",
+      "Bash(C:\\\\Python314\\\\python.exe -m pip install openpyxl --target \"C:\\\\Users\\\\a.leusink\\\\Desktop\\\\Dev\\\\InvoiceImporter\\\\venv\\\\Lib\\\\site-packages\" -q)",
+      "Bash(venv/Scripts/python -m ensurepip)",
+      "Bash(venv/Scripts/python -m pip install openpyxl -q)",
+      "Bash(venv/Scripts/python -c \"import openpyxl; print\\('ok'\\)\")"
+    ]
+  }
+}

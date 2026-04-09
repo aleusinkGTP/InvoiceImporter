@@ -1,0 +1,382 @@
+2026-04-02 12:18:45,273  INFO  [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5050
+2026-04-02 12:18:45,274  INFO  [33mPress CTRL+C to quit[0m
+2026-04-02 12:18:45,280  INFO   * Restarting with stat
+2026-04-02 12:18:46,057  WARNING   * Debugger is active!
+2026-04-02 12:18:46,063  INFO   * Debugger PIN: 142-400-290
+2026-04-02 12:18:46,421  INFO  127.0.0.1 - - [02/Apr/2026 12:18:46] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-04-02 12:18:46,592  INFO  127.0.0.1 - - [02/Apr/2026 12:18:46] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2026-04-02 12:18:46,593  INFO  127.0.0.1 - - [02/Apr/2026 12:18:46] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2026-04-02 12:18:47,267  INFO  127.0.0.1 - - [02/Apr/2026 12:18:47] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=tLfNGH650NfrlEfuLGko HTTP/1.1" 200 -
+2026-04-02 12:18:47,674  INFO  127.0.0.1 - - [02/Apr/2026 12:18:47] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2026-04-02 13:59:49,941  INFO  [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5050
+2026-04-02 13:59:49,941  INFO  [33mPress CTRL+C to quit[0m
+2026-04-02 13:59:49,946  INFO   * Restarting with stat
+2026-04-02 13:59:50,562  WARNING   * Debugger is active!
+2026-04-02 13:59:50,566  INFO   * Debugger PIN: 900-531-219
+2026-04-02 14:33:10,168  INFO  [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5050
+2026-04-02 14:33:10,168  INFO  [33mPress CTRL+C to quit[0m
+2026-04-02 14:33:10,170  INFO   * Restarting with stat
+2026-04-02 14:33:10,823  WARNING   * Debugger is active!
+2026-04-02 14:33:10,828  INFO   * Debugger PIN: 900-531-219
+2026-04-02 15:07:28,653  INFO  [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5050
+2026-04-02 15:07:28,653  INFO  [33mPress CTRL+C to quit[0m
+2026-04-02 15:07:28,655  INFO   * Restarting with stat
+2026-04-02 15:07:29,269  WARNING   * Debugger is active!
+2026-04-02 15:07:29,274  INFO   * Debugger PIN: 900-531-219
+2026-04-02 15:09:33,042  INFO  [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5050
+2026-04-02 15:09:33,042  INFO  [33mPress CTRL+C to quit[0m
+2026-04-02 15:09:33,044  INFO   * Restarting with stat
+2026-04-02 15:09:33,700  WARNING   * Debugger is active!
+2026-04-02 15:09:33,704  INFO   * Debugger PIN: 900-531-219
+2026-04-02 15:10:52,423  INFO  [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5050
+2026-04-02 15:10:52,423  INFO  [33mPress CTRL+C to quit[0m
+2026-04-02 15:10:52,425  INFO   * Restarting with stat
+2026-04-02 15:10:53,040  WARNING   * Debugger is active!
+2026-04-02 15:10:53,044  INFO   * Debugger PIN: 900-531-219
+2026-04-02 15:12:10,567  INFO   * Detected change in 'C:\\Users\\a.leusink\\Desktop\\Dev\\InvoiceImporter\\app.py', reloading
+2026-04-02 15:12:10,609  INFO   * Restarting with stat
+2026-04-02 15:12:11,252  WARNING   * Debugger is active!
+2026-04-02 15:12:11,256  INFO   * Debugger PIN: 900-531-219
+2026-04-02 15:12:42,949  INFO  [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5050
+2026-04-02 15:12:42,949  INFO  [33mPress CTRL+C to quit[0m
+2026-04-02 15:12:42,951  INFO   * Restarting with stat
+2026-04-02 15:12:43,555  WARNING   * Debugger is active!
+2026-04-02 15:12:43,559  INFO   * Debugger PIN: 900-531-219
+2026-04-02 15:15:43,543  INFO   * Detected change in 'C:\\Users\\a.leusink\\Desktop\\Dev\\InvoiceImporter\\app.py', reloading
+2026-04-02 15:15:43,588  INFO   * Restarting with stat
+2026-04-02 15:15:44,245  WARNING   * Debugger is active!
+2026-04-02 15:15:44,249  INFO   * Debugger PIN: 900-531-219
+2026-04-02 15:16:56,861  INFO  [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5050
+2026-04-02 15:16:56,862  INFO  [33mPress CTRL+C to quit[0m
+2026-04-02 15:16:56,863  INFO   * Restarting with stat
+2026-04-02 15:16:57,504  WARNING   * Debugger is active!
+2026-04-02 15:16:57,508  INFO   * Debugger PIN: 900-531-219
+2026-04-02 15:17:53,149  INFO   * Detected change in 'C:\\Users\\a.leusink\\Desktop\\Dev\\InvoiceImporter\\app.py', reloading
+2026-04-02 15:17:53,219  INFO   * Restarting with stat
+2026-04-02 15:17:54,189  WARNING   * Debugger is active!
+2026-04-02 15:17:54,193  INFO   * Debugger PIN: 900-531-219
+2026-04-02 15:17:58,458  INFO   * Detected change in 'C:\\Users\\a.leusink\\Desktop\\Dev\\InvoiceImporter\\app.py', reloading
+2026-04-02 15:17:58,513  INFO   * Restarting with stat
+2026-04-02 15:17:59,157  WARNING   * Debugger is active!
+2026-04-02 15:17:59,161  INFO   * Debugger PIN: 900-531-219
+2026-04-02 15:19:46,869  INFO  [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5050
+2026-04-02 15:19:46,869  INFO  [33mPress CTRL+C to quit[0m
+2026-04-02 15:19:46,870  INFO   * Restarting with stat
+2026-04-02 15:19:47,468  WARNING   * Debugger is active!
+2026-04-02 15:19:47,472  INFO   * Debugger PIN: 900-531-219
+2026-04-02 15:24:50,719  INFO   * Detected change in 'C:\\Users\\a.leusink\\Desktop\\Dev\\InvoiceImporter\\app.py', reloading
+2026-04-02 15:24:50,770  INFO   * Restarting with stat
+2026-04-02 15:24:51,719  WARNING   * Debugger is active!
+2026-04-02 15:24:51,722  INFO   * Debugger PIN: 900-531-219
+2026-04-02 15:28:24,438  INFO  [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5050
+2026-04-02 15:28:24,438  INFO  [33mPress CTRL+C to quit[0m
+2026-04-02 15:28:24,440  INFO   * Restarting with stat
+2026-04-02 15:28:25,047  WARNING   * Debugger is active!
+2026-04-02 15:28:25,051  INFO   * Debugger PIN: 900-531-219
+2026-04-02 15:31:22,921  INFO  [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5050
+2026-04-02 15:31:22,921  INFO  [33mPress CTRL+C to quit[0m
+2026-04-02 15:31:22,922  INFO   * Restarting with stat
+2026-04-02 15:31:23,540  WARNING   * Debugger is active!
+2026-04-02 15:31:23,544  INFO   * Debugger PIN: 900-531-219
+2026-04-02 15:33:39,952  INFO  [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5050
+2026-04-02 15:33:39,952  INFO  [33mPress CTRL+C to quit[0m
+2026-04-02 15:33:39,954  INFO   * Restarting with stat
+2026-04-02 15:33:40,573  WARNING   * Debugger is active!
+2026-04-02 15:33:40,577  INFO   * Debugger PIN: 900-531-219
+2026-04-02 15:35:07,829  INFO  [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5050
+2026-04-02 15:35:07,829  INFO  [33mPress CTRL+C to quit[0m
+2026-04-02 15:35:07,830  INFO   * Restarting with stat
+2026-04-02 15:35:08,431  WARNING   * Debugger is active!
+2026-04-02 15:35:08,435  INFO   * Debugger PIN: 900-531-219
+2026-04-02 15:35:12,782  INFO  127.0.0.1 - - [02/Apr/2026 15:35:12] "GET / HTTP/1.1" 200 -
+2026-04-02 15:35:12,811  INFO  127.0.0.1 - - [02/Apr/2026 15:35:12] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-04-02 15:35:13,392  INFO  127.0.0.1 - - [02/Apr/2026 15:35:13] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 15:35:14,442  INFO  127.0.0.1 - - [02/Apr/2026 15:35:14] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-02 15:35:16,132  INFO  127.0.0.1 - - [02/Apr/2026 15:35:16] "GET /api/recipes HTTP/1.1" 200 -
+2026-04-02 15:35:17,375  INFO  127.0.0.1 - - [02/Apr/2026 15:35:17] "GET /api/recipes/wellington_house HTTP/1.1" 200 -
+2026-04-02 15:36:16,004  INFO  127.0.0.1 - - [02/Apr/2026 15:36:16] "GET /api/recipes HTTP/1.1" 200 -
+2026-04-02 15:36:17,274  INFO  127.0.0.1 - - [02/Apr/2026 15:36:17] "GET /api/recipes/wellington_house HTTP/1.1" 200 -
+2026-04-02 15:37:51,521  INFO  127.0.0.1 - - [02/Apr/2026 15:37:51] "POST /api/recipes/wellington_house HTTP/1.1" 200 -
+2026-04-02 15:37:51,771  INFO  127.0.0.1 - - [02/Apr/2026 15:37:51] "GET /api/recipes HTTP/1.1" 200 -
+2026-04-02 15:37:57,963  INFO  127.0.0.1 - - [02/Apr/2026 15:37:57] "GET /api/invoices?queue=review HTTP/1.1" 200 -
+2026-04-02 15:38:01,123  INFO  127.0.0.1 - - [02/Apr/2026 15:38:01] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 15:38:02,018  INFO  127.0.0.1 - - [02/Apr/2026 15:38:02] "GET /api/invoices?queue=review HTTP/1.1" 200 -
+2026-04-02 15:38:03,098  INFO  127.0.0.1 - - [02/Apr/2026 15:38:03] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 15:38:08,420  INFO  {"ts": "2026-04-02T15:38:08.420228", "action": "upload", "file": "Invoice1246615.pdf"}
+2026-04-02 15:38:08,421  INFO  127.0.0.1 - - [02/Apr/2026 15:38:08] "POST /api/upload HTTP/1.1" 200 -
+2026-04-02 15:38:08,926  INFO  127.0.0.1 - - [02/Apr/2026 15:38:08] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 15:38:10,389  INFO  127.0.0.1 - - [02/Apr/2026 15:38:10] "POST /api/parse HTTP/1.1" 200 -
+2026-04-02 15:38:10,606  INFO  127.0.0.1 - - [02/Apr/2026 15:38:10] "GET /pdf/Invoice1246615.pdf HTTP/1.1" 200 -
+2026-04-02 15:38:10,786  INFO  127.0.0.1 - - [02/Apr/2026 15:38:10] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 15:39:16,082  INFO  127.0.0.1 - - [02/Apr/2026 15:39:16] "[36mGET /pdf/Invoice1246615.pdf HTTP/1.1[0m" 304 -
+2026-04-02 15:39:16,299  INFO  127.0.0.1 - - [02/Apr/2026 15:39:16] "POST /api/parse HTTP/1.1" 200 -
+2026-04-02 15:39:16,324  INFO  127.0.0.1 - - [02/Apr/2026 15:39:16] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 15:39:19,268  INFO  127.0.0.1 - - [02/Apr/2026 15:39:19] "GET /api/recipes HTTP/1.1" 200 -
+2026-04-02 15:39:21,139  INFO  127.0.0.1 - - [02/Apr/2026 15:39:21] "GET /api/recipes/wellington_house HTTP/1.1" 200 -
+2026-04-02 15:39:24,321  INFO  127.0.0.1 - - [02/Apr/2026 15:39:24] "POST /api/recipes/wellington_house HTTP/1.1" 200 -
+2026-04-02 15:39:24,640  INFO  127.0.0.1 - - [02/Apr/2026 15:39:24] "GET /api/recipes HTTP/1.1" 200 -
+2026-04-02 15:39:26,717  INFO  127.0.0.1 - - [02/Apr/2026 15:39:26] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 15:39:27,764  INFO  127.0.0.1 - - [02/Apr/2026 15:39:27] "[36mGET /pdf/Invoice1246615.pdf HTTP/1.1[0m" 304 -
+2026-04-02 15:39:27,926  INFO  127.0.0.1 - - [02/Apr/2026 15:39:27] "POST /api/parse HTTP/1.1" 200 -
+2026-04-02 15:39:28,016  INFO  127.0.0.1 - - [02/Apr/2026 15:39:28] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 15:42:42,206  INFO  127.0.0.1 - - [02/Apr/2026 15:42:42] "GET / HTTP/1.1" 200 -
+2026-04-02 15:42:42,846  INFO  127.0.0.1 - - [02/Apr/2026 15:42:42] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 15:42:43,384  INFO  127.0.0.1 - - [02/Apr/2026 15:42:43] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-02 15:42:44,792  INFO  127.0.0.1 - - [02/Apr/2026 15:42:44] "[36mGET /pdf/Invoice1246615.pdf HTTP/1.1[0m" 304 -
+2026-04-02 15:42:45,005  INFO  127.0.0.1 - - [02/Apr/2026 15:42:45] "POST /api/parse HTTP/1.1" 200 -
+2026-04-02 15:42:45,061  INFO  127.0.0.1 - - [02/Apr/2026 15:42:45] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 15:47:43,558  INFO  127.0.0.1 - - [02/Apr/2026 15:47:43] "GET / HTTP/1.1" 200 -
+2026-04-02 15:47:44,244  INFO  127.0.0.1 - - [02/Apr/2026 15:47:44] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 15:47:44,781  INFO  127.0.0.1 - - [02/Apr/2026 15:47:44] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-02 15:47:46,129  INFO  127.0.0.1 - - [02/Apr/2026 15:47:46] "[36mGET /pdf/Invoice1246615.pdf HTTP/1.1[0m" 304 -
+2026-04-02 15:47:46,304  INFO  127.0.0.1 - - [02/Apr/2026 15:47:46] "POST /api/parse HTTP/1.1" 200 -
+2026-04-02 15:47:46,411  INFO  127.0.0.1 - - [02/Apr/2026 15:47:46] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 15:48:12,409  INFO  {"ts": "2026-04-02T15:48:12.409840", "action": "upload", "file": "SanMar Invoice - INV-158505346.pdf"}
+2026-04-02 15:48:12,410  INFO  127.0.0.1 - - [02/Apr/2026 15:48:12] "POST /api/upload HTTP/1.1" 200 -
+2026-04-02 15:48:13,184  INFO  127.0.0.1 - - [02/Apr/2026 15:48:13] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 15:49:00,261  INFO  127.0.0.1 - - [02/Apr/2026 15:49:00] "GET /api/recipes HTTP/1.1" 200 -
+2026-04-02 15:49:01,623  INFO  127.0.0.1 - - [02/Apr/2026 15:49:01] "GET /api/recipes/wellington_house HTTP/1.1" 200 -
+2026-04-02 15:49:09,551  INFO  127.0.0.1 - - [02/Apr/2026 15:49:09] "POST /api/recipes/wellington_house HTTP/1.1" 200 -
+2026-04-02 15:49:09,866  INFO  127.0.0.1 - - [02/Apr/2026 15:49:09] "GET /api/recipes HTTP/1.1" 200 -
+2026-04-02 15:49:12,710  INFO  127.0.0.1 - - [02/Apr/2026 15:49:12] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 15:49:15,350  INFO  127.0.0.1 - - [02/Apr/2026 15:49:15] "POST /api/parse HTTP/1.1" 200 -
+2026-04-02 15:49:15,758  INFO  127.0.0.1 - - [02/Apr/2026 15:49:15] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 15:49:18,917  INFO   * Detected change in 'C:\\Users\\a.leusink\\Desktop\\Dev\\InvoiceImporter\\app.py', reloading
+2026-04-02 15:49:19,002  INFO   * Restarting with stat
+2026-04-02 15:49:19,968  WARNING   * Debugger is active!
+2026-04-02 15:49:19,972  INFO   * Debugger PIN: 900-531-219
+2026-04-02 15:49:58,673  INFO  [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5050
+2026-04-02 15:49:58,673  INFO  [33mPress CTRL+C to quit[0m
+2026-04-02 15:49:58,674  INFO   * Restarting with stat
+2026-04-02 15:49:59,277  WARNING   * Debugger is active!
+2026-04-02 15:49:59,284  INFO   * Debugger PIN: 900-531-219
+2026-04-02 15:50:01,123  INFO  127.0.0.1 - - [02/Apr/2026 15:50:01] "GET / HTTP/1.1" 200 -
+2026-04-02 15:50:01,937  INFO  127.0.0.1 - - [02/Apr/2026 15:50:01] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 15:50:02,373  INFO  127.0.0.1 - - [02/Apr/2026 15:50:02] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-02 15:50:04,259  INFO  127.0.0.1 - - [02/Apr/2026 15:50:04] "[36mGET /pdf/Invoice1246615.pdf HTTP/1.1[0m" 304 -
+2026-04-02 15:50:04,460  INFO  127.0.0.1 - - [02/Apr/2026 15:50:04] "POST /api/parse HTTP/1.1" 200 -
+2026-04-02 15:50:04,626  INFO  127.0.0.1 - - [02/Apr/2026 15:50:04] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 15:53:01,435  INFO  127.0.0.1 - - [02/Apr/2026 15:53:01] "GET / HTTP/1.1" 200 -
+2026-04-02 15:53:02,166  INFO  127.0.0.1 - - [02/Apr/2026 15:53:02] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 15:53:02,545  INFO  127.0.0.1 - - [02/Apr/2026 15:53:02] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-02 15:53:07,216  INFO  127.0.0.1 - - [02/Apr/2026 15:53:07] "[36mGET /pdf/Invoice1246615.pdf HTTP/1.1[0m" 304 -
+2026-04-02 15:53:07,377  INFO  127.0.0.1 - - [02/Apr/2026 15:53:07] "POST /api/parse HTTP/1.1" 200 -
+2026-04-02 15:53:07,552  INFO  127.0.0.1 - - [02/Apr/2026 15:53:07] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 15:56:25,470  INFO  127.0.0.1 - - [02/Apr/2026 15:56:25] "GET / HTTP/1.1" 200 -
+2026-04-02 15:56:26,230  INFO  127.0.0.1 - - [02/Apr/2026 15:56:26] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 15:56:26,710  INFO  127.0.0.1 - - [02/Apr/2026 15:56:26] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-02 15:56:32,052  INFO  127.0.0.1 - - [02/Apr/2026 15:56:32] "[36mGET /pdf/Invoice1246615.pdf HTTP/1.1[0m" 304 -
+2026-04-02 15:56:32,209  INFO  127.0.0.1 - - [02/Apr/2026 15:56:32] "POST /api/parse HTTP/1.1" 200 -
+2026-04-02 15:56:32,375  INFO  127.0.0.1 - - [02/Apr/2026 15:56:32] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 15:58:34,616  INFO  127.0.0.1 - - [02/Apr/2026 15:58:34] "GET / HTTP/1.1" 200 -
+2026-04-02 15:58:35,385  INFO  127.0.0.1 - - [02/Apr/2026 15:58:35] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 15:58:35,760  INFO  127.0.0.1 - - [02/Apr/2026 15:58:35] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-02 16:00:31,037  INFO  127.0.0.1 - - [02/Apr/2026 16:00:31] "GET /api/recipes HTTP/1.1" 200 -
+2026-04-02 16:00:32,384  INFO  127.0.0.1 - - [02/Apr/2026 16:00:32] "GET /api/recipes/adidas HTTP/1.1" 200 -
+2026-04-02 16:00:38,863  INFO  127.0.0.1 - - [02/Apr/2026 16:00:38] "GET /api/recipes/wellington_house HTTP/1.1" 200 -
+2026-04-02 16:01:02,527  INFO   * Detected change in 'C:\\Users\\a.leusink\\Desktop\\Dev\\InvoiceImporter\\app.py', reloading
+2026-04-02 16:01:02,613  INFO   * Restarting with stat
+2026-04-02 16:01:03,590  WARNING   * Debugger is active!
+2026-04-02 16:01:03,594  INFO   * Debugger PIN: 900-531-219
+2026-04-02 16:01:27,334  INFO  127.0.0.1 - - [02/Apr/2026 16:01:27] "GET / HTTP/1.1" 200 -
+2026-04-02 16:01:28,137  INFO  127.0.0.1 - - [02/Apr/2026 16:01:28] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 16:01:28,604  INFO  127.0.0.1 - - [02/Apr/2026 16:01:28] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-02 16:01:30,172  INFO  127.0.0.1 - - [02/Apr/2026 16:01:30] "[36mGET /pdf/Invoice1246615.pdf HTTP/1.1[0m" 304 -
+2026-04-02 16:01:30,411  INFO  127.0.0.1 - - [02/Apr/2026 16:01:30] "POST /api/parse HTTP/1.1" 200 -
+2026-04-02 16:01:30,588  INFO  127.0.0.1 - - [02/Apr/2026 16:01:30] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 16:01:46,774  INFO  127.0.0.1 - - [02/Apr/2026 16:01:46] "GET /api/recipes HTTP/1.1" 200 -
+2026-04-02 16:01:48,715  INFO  127.0.0.1 - - [02/Apr/2026 16:01:48] "GET /api/recipes/wellington_house HTTP/1.1" 200 -
+2026-04-02 16:01:52,286  INFO  127.0.0.1 - - [02/Apr/2026 16:01:52] "POST /api/recipes/wellington_house HTTP/1.1" 200 -
+2026-04-02 16:01:52,630  INFO  127.0.0.1 - - [02/Apr/2026 16:01:52] "[35m[1mGET /api/recipes HTTP/1.1[0m" 500 -
+2026-04-02 16:01:55,429  INFO  127.0.0.1 - - [02/Apr/2026 16:01:55] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 16:01:56,838  ERROR  Parse error for Invoice1246615.pdf: Traceback (most recent call last):
+  File "C:\Users\a.leusink\Desktop\Dev\InvoiceImporter\app.py", line 214, in api_parse
+    parsed = parse_invoice(str(pdf_path))
+  File "C:\Users\a.leusink\Desktop\Dev\InvoiceImporter\parse_invoice.py", line 225, in parse_invoice
+    recipe = load_recipe(vendor_key)
+  File "C:\Users\a.leusink\Desktop\Dev\InvoiceImporter\parse_invoice.py", line 31, in load_recipe
+    return yaml.safe_load(f)
+           ~~~~~~~~~~~~~~^^^
+  File "C:\Users\a.leusink\Desktop\Dev\InvoiceImporter\venv\Lib\site-packages\yaml\__init__.py", line 125, in safe_load
+    return load(stream, SafeLoader)
+  File "C:\Users\a.leusink\Desktop\Dev\InvoiceImporter\venv\Lib\site-packages\yaml\__init__.py", line 81, in load
+    return loader.get_single_data()
+           ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\a.leusink\Desktop\Dev\InvoiceImporter\venv\Lib\site-packages\yaml\constructor.py", line 49, in get_single_data
+    node = self.get_single_node()
+  File "C:\Users\a.leusink\Desktop\Dev\InvoiceImporter\venv\Lib\site-packages\yaml\composer.py", line 36, in get_single_node
+    document = self.compose_document()
+  File "C:\Users\a.leusink\Desktop\Dev\InvoiceImporter\venv\Lib\site-packages\yaml\composer.py", line 55, in compose_document
+    node = self.compose_node(None, None)
+  File "C:\Users\a.leusink\Desktop\Dev\InvoiceImporter\venv\Lib\site-packages\yaml\composer.py", line 84, in compose_node
+    node = self.compose_mapping_node(anchor)
+  File "C:\Users\a.leusink\Desktop\Dev\InvoiceImporter\venv\Lib\site-packages\yaml\composer.py", line 133, in compose_mapping_node
+    item_value = self.compose_node(node, item_key)
+  File "C:\Users\a.leusink\Desktop\Dev\InvoiceImporter\venv\Lib\site-packages\yaml\composer.py", line 64, in compose_node
+    if self.check_event(AliasEvent):
+       ~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\a.leusink\Desktop\Dev\InvoiceImporter\venv\Lib\site-packages\yaml\parser.py", line 98, in check_event
+    self.current_event = self.state()
+                         ~~~~~~~~~~^^
+  File "C:\Users\a.leusink\Desktop\Dev\InvoiceImporter\venv\Lib\site-packages\yaml\parser.py", line 449, in parse_block_mapping_value
+    if not self.check_token(KeyToken, ValueToken, BlockEndToken):
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\a.leusink\Desktop\Dev\InvoiceImporter\venv\Lib\site-packages\yaml\scanner.py", line 115, in check_token
+    while self.need_more_tokens():
+          ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\a.leusink\Desktop\Dev\InvoiceImporter\venv\Lib\site-packages\yaml\scanner.py", line 152, in need_more_tokens
+    self.stale_possible_simple_keys()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\a.leusink\Desktop\Dev\InvoiceImporter\venv\Lib\site-packages\yaml\scanner.py", line 291, in stale_possible_simple_keys
+    raise ScannerError("while scanning a simple key", key.mark,
+            "could not find expected ':'", self.get_mark())
+yaml.scanner.ScannerError: while scanning a simple key
+  in "C:\Users\a.leusink\Desktop\Dev\InvoiceImporter\recipes\wellington_house.yaml", line 15, column 1
+could not find expected ':'
+  in "C:\Users\a.leusink\Desktop\Dev\InvoiceImporter\recipes\wellington_house.yaml", line 17, column 1
+
+2026-04-02 16:01:56,838  INFO  127.0.0.1 - - [02/Apr/2026 16:01:56] "[35m[1mPOST /api/parse HTTP/1.1[0m" 500 -
+2026-04-02 16:01:57,010  INFO  127.0.0.1 - - [02/Apr/2026 16:01:57] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 16:05:03,735  INFO   * Detected change in 'C:\\Users\\a.leusink\\Desktop\\Dev\\InvoiceImporter\\app.py', reloading
+2026-04-02 16:05:03,872  INFO   * Restarting with stat
+2026-04-02 16:05:05,193  WARNING   * Debugger is active!
+2026-04-02 16:05:05,196  INFO   * Debugger PIN: 900-531-219
+2026-04-02 16:07:09,140  INFO  [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5050
+2026-04-02 16:07:09,140  INFO  [33mPress CTRL+C to quit[0m
+2026-04-02 16:07:09,142  INFO   * Restarting with stat
+2026-04-02 16:07:09,784  WARNING   * Debugger is active!
+2026-04-02 16:07:09,788  INFO   * Debugger PIN: 900-531-219
+2026-04-02 16:07:13,107  INFO  127.0.0.1 - - [02/Apr/2026 16:07:13] "GET / HTTP/1.1" 200 -
+2026-04-02 16:07:13,890  INFO  127.0.0.1 - - [02/Apr/2026 16:07:13] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 16:07:14,299  INFO  127.0.0.1 - - [02/Apr/2026 16:07:14] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-02 16:07:18,061  INFO  127.0.0.1 - - [02/Apr/2026 16:07:18] "[36mGET /pdf/Invoice1246615.pdf HTTP/1.1[0m" 304 -
+2026-04-02 16:07:18,232  INFO  127.0.0.1 - - [02/Apr/2026 16:07:18] "POST /api/parse HTTP/1.1" 200 -
+2026-04-02 16:07:18,396  INFO  127.0.0.1 - - [02/Apr/2026 16:07:18] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 16:07:28,066  INFO  127.0.0.1 - - [02/Apr/2026 16:07:28] "GET /api/recipes HTTP/1.1" 200 -
+2026-04-02 16:07:29,179  INFO  127.0.0.1 - - [02/Apr/2026 16:07:29] "GET /api/recipes/wellington_house HTTP/1.1" 200 -
+2026-04-02 16:07:30,896  INFO  127.0.0.1 - - [02/Apr/2026 16:07:30] "POST /api/recipes/wellington_house HTTP/1.1" 200 -
+2026-04-02 16:07:31,208  INFO  127.0.0.1 - - [02/Apr/2026 16:07:31] "GET /api/recipes HTTP/1.1" 200 -
+2026-04-02 16:07:32,534  INFO  127.0.0.1 - - [02/Apr/2026 16:07:32] "POST /api/parse HTTP/1.1" 200 -
+2026-04-02 16:07:33,007  INFO  127.0.0.1 - - [02/Apr/2026 16:07:33] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 16:07:34,097  INFO  127.0.0.1 - - [02/Apr/2026 16:07:34] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 16:07:35,474  INFO  127.0.0.1 - - [02/Apr/2026 16:07:35] "POST /api/parse HTTP/1.1" 200 -
+2026-04-02 16:07:35,936  INFO  127.0.0.1 - - [02/Apr/2026 16:07:35] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 16:07:40,512  INFO  127.0.0.1 - - [02/Apr/2026 16:07:40] "GET /pdf/SanMar%20Invoice%20-%20INV-158505346.pdf HTTP/1.1" 200 -
+2026-04-02 16:07:40,764  INFO  127.0.0.1 - - [02/Apr/2026 16:07:40] "POST /api/parse HTTP/1.1" 200 -
+2026-04-02 16:07:40,925  INFO  127.0.0.1 - - [02/Apr/2026 16:07:40] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 16:07:52,567  INFO  127.0.0.1 - - [02/Apr/2026 16:07:52] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 16:07:52,640  INFO  127.0.0.1 - - [02/Apr/2026 16:07:52] "[36mGET /pdf/Invoice1246615.pdf HTTP/1.1[0m" 304 -
+2026-04-02 16:07:52,727  INFO  127.0.0.1 - - [02/Apr/2026 16:07:52] "POST /api/parse HTTP/1.1" 200 -
+2026-04-02 16:09:24,684  INFO  [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5050
+2026-04-02 16:09:24,684  INFO  [33mPress CTRL+C to quit[0m
+2026-04-02 16:09:24,685  INFO   * Restarting with stat
+2026-04-02 16:09:25,313  WARNING   * Debugger is active!
+2026-04-02 16:09:25,319  INFO   * Debugger PIN: 900-531-219
+2026-04-02 16:09:26,560  INFO  127.0.0.1 - - [02/Apr/2026 16:09:26] "GET / HTTP/1.1" 200 -
+2026-04-02 16:09:27,370  INFO  127.0.0.1 - - [02/Apr/2026 16:09:27] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 16:09:27,828  INFO  127.0.0.1 - - [02/Apr/2026 16:09:27] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-02 16:09:30,704  INFO  127.0.0.1 - - [02/Apr/2026 16:09:30] "GET /api/recipes HTTP/1.1" 200 -
+2026-04-02 16:09:31,604  INFO  127.0.0.1 - - [02/Apr/2026 16:09:31] "POST /api/parse HTTP/1.1" 200 -
+2026-04-02 16:09:31,835  INFO  127.0.0.1 - - [02/Apr/2026 16:09:31] "[36mGET /pdf/Invoice1246615.pdf HTTP/1.1[0m" 304 -
+2026-04-02 16:09:32,087  INFO  127.0.0.1 - - [02/Apr/2026 16:09:32] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 16:09:33,712  INFO  127.0.0.1 - - [02/Apr/2026 16:09:33] "POST /api/parse HTTP/1.1" 200 -
+2026-04-02 16:09:33,869  INFO  127.0.0.1 - - [02/Apr/2026 16:09:33] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 16:09:35,296  INFO  127.0.0.1 - - [02/Apr/2026 16:09:35] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 16:09:35,425  INFO  127.0.0.1 - - [02/Apr/2026 16:09:35] "POST /api/parse HTTP/1.1" 200 -
+2026-04-02 16:09:35,852  INFO  127.0.0.1 - - [02/Apr/2026 16:09:35] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 16:09:37,493  INFO  127.0.0.1 - - [02/Apr/2026 16:09:37] "GET /api/recipes HTTP/1.1" 200 -
+2026-04-02 16:09:38,479  INFO  127.0.0.1 - - [02/Apr/2026 16:09:38] "GET /api/recipes/wellington_house HTTP/1.1" 200 -
+2026-04-02 16:09:41,837  INFO  127.0.0.1 - - [02/Apr/2026 16:09:41] "POST /api/recipes/wellington_house HTTP/1.1" 200 -
+2026-04-02 16:09:42,097  INFO  127.0.0.1 - - [02/Apr/2026 16:09:42] "GET /api/recipes HTTP/1.1" 200 -
+2026-04-02 16:09:42,857  INFO  127.0.0.1 - - [02/Apr/2026 16:09:42] "GET /api/recipes/wellington_house HTTP/1.1" 200 -
+2026-04-02 16:09:48,402  INFO  127.0.0.1 - - [02/Apr/2026 16:09:48] "POST /api/recipes/wellington_house HTTP/1.1" 200 -
+2026-04-02 16:09:48,668  INFO  127.0.0.1 - - [02/Apr/2026 16:09:48] "GET /api/recipes HTTP/1.1" 200 -
+2026-04-02 16:09:50,855  INFO  127.0.0.1 - - [02/Apr/2026 16:09:50] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 16:09:51,023  INFO  127.0.0.1 - - [02/Apr/2026 16:09:51] "POST /api/parse HTTP/1.1" 200 -
+2026-04-02 16:09:51,396  INFO  127.0.0.1 - - [02/Apr/2026 16:09:51] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 16:09:53,452  INFO  127.0.0.1 - - [02/Apr/2026 16:09:53] "[36mGET /pdf/SanMar%20Invoice%20-%20INV-158505346.pdf HTTP/1.1[0m" 304 -
+2026-04-02 16:09:53,700  INFO  127.0.0.1 - - [02/Apr/2026 16:09:53] "POST /api/parse HTTP/1.1" 200 -
+2026-04-02 16:09:53,870  INFO  127.0.0.1 - - [02/Apr/2026 16:09:53] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 16:09:55,529  INFO  127.0.0.1 - - [02/Apr/2026 16:09:55] "[36mGET /pdf/Invoice1246615.pdf HTTP/1.1[0m" 304 -
+2026-04-02 16:09:55,529  INFO  127.0.0.1 - - [02/Apr/2026 16:09:55] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 16:09:55,616  INFO  127.0.0.1 - - [02/Apr/2026 16:09:55] "POST /api/parse HTTP/1.1" 200 -
+2026-04-02 16:11:06,321  INFO   * Detected change in 'C:\\Users\\a.leusink\\Desktop\\Dev\\InvoiceImporter\\app.py', reloading
+2026-04-02 16:11:06,422  INFO   * Restarting with stat
+2026-04-02 16:11:07,078  WARNING   * Debugger is active!
+2026-04-02 16:11:07,081  INFO   * Debugger PIN: 900-531-219
+2026-04-02 16:11:14,429  INFO  127.0.0.1 - - [02/Apr/2026 16:11:14] "GET / HTTP/1.1" 200 -
+2026-04-02 16:11:15,222  INFO  127.0.0.1 - - [02/Apr/2026 16:11:15] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 16:11:15,667  INFO  127.0.0.1 - - [02/Apr/2026 16:11:15] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-02 16:11:17,832  INFO  127.0.0.1 - - [02/Apr/2026 16:11:17] "[36mGET /pdf/Invoice1246615.pdf HTTP/1.1[0m" 304 -
+2026-04-02 16:11:18,008  INFO  127.0.0.1 - - [02/Apr/2026 16:11:18] "POST /api/parse HTTP/1.1" 200 -
+2026-04-02 16:11:18,164  INFO  127.0.0.1 - - [02/Apr/2026 16:11:18] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 16:11:22,292  INFO  {"ts": "2026-04-02T16:11:22.292095", "action": "push", "file": "Invoice1246615.pdf", "dry_run": true, "status": "dry_run", "vendor": "wellington_house", "invoice_number": "1246615"}
+2026-04-02 16:11:22,292  INFO  127.0.0.1 - - [02/Apr/2026 16:11:22] "POST /api/push HTTP/1.1" 200 -
+2026-04-02 16:18:57,831  INFO   * Detected change in 'C:\\Users\\a.leusink\\Desktop\\Dev\\InvoiceImporter\\parse_invoice.py', reloading
+2026-04-02 16:18:57,900  INFO   * Restarting with stat
+2026-04-02 16:18:58,836  WARNING   * Debugger is active!
+2026-04-02 16:18:58,840  INFO   * Debugger PIN: 900-531-219
+2026-04-02 16:19:01,019  INFO   * Detected change in 'C:\\Users\\a.leusink\\Desktop\\Dev\\InvoiceImporter\\parse_invoice.py', reloading
+2026-04-02 16:19:01,082  INFO   * Restarting with stat
+2026-04-02 16:19:01,699  WARNING   * Debugger is active!
+2026-04-02 16:19:01,703  INFO   * Debugger PIN: 900-531-219
+2026-04-02 16:19:08,043  INFO   * Detected change in 'C:\\Users\\a.leusink\\Desktop\\Dev\\InvoiceImporter\\app.py', reloading
+2026-04-02 16:19:08,088  INFO   * Restarting with stat
+2026-04-02 16:19:08,770  WARNING   * Debugger is active!
+2026-04-02 16:19:08,774  INFO   * Debugger PIN: 900-531-219
+2026-04-02 16:19:15,166  INFO   * Detected change in 'C:\\Users\\a.leusink\\Desktop\\Dev\\InvoiceImporter\\app.py', reloading
+2026-04-02 16:19:15,233  INFO   * Restarting with stat
+2026-04-02 16:19:16,002  WARNING   * Debugger is active!
+2026-04-02 16:19:16,006  INFO   * Debugger PIN: 900-531-219
+2026-04-02 16:19:27,642  INFO   * Detected change in 'C:\\Users\\a.leusink\\Desktop\\Dev\\InvoiceImporter\\app.py', reloading
+2026-04-02 16:19:27,685  INFO   * Restarting with stat
+2026-04-02 16:19:28,300  WARNING   * Debugger is active!
+2026-04-02 16:19:28,304  INFO   * Debugger PIN: 900-531-219
+2026-04-02 16:19:36,740  INFO   * Detected change in 'C:\\Users\\a.leusink\\Desktop\\Dev\\InvoiceImporter\\app.py', reloading
+2026-04-02 16:19:36,786  INFO   * Restarting with stat
+2026-04-02 16:19:37,430  WARNING   * Debugger is active!
+2026-04-02 16:19:37,436  INFO   * Debugger PIN: 900-531-219
+2026-04-02 16:19:46,939  INFO   * Detected change in 'C:\\Users\\a.leusink\\Desktop\\Dev\\InvoiceImporter\\push_to_acumatica.py', reloading
+2026-04-02 16:19:46,983  INFO   * Restarting with stat
+2026-04-02 16:19:47,601  WARNING   * Debugger is active!
+2026-04-02 16:19:47,605  INFO   * Debugger PIN: 900-531-219
+2026-04-02 16:22:48,156  INFO  [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5050
+2026-04-02 16:22:48,156  INFO  [33mPress CTRL+C to quit[0m
+2026-04-02 16:22:48,157  INFO   * Restarting with stat
+2026-04-02 16:22:48,777  WARNING   * Debugger is active!
+2026-04-02 16:22:48,781  INFO   * Debugger PIN: 900-531-219
+2026-04-02 16:24:10,913  INFO  127.0.0.1 - - [02/Apr/2026 16:24:10] "GET / HTTP/1.1" 200 -
+2026-04-02 16:24:11,646  INFO  127.0.0.1 - - [02/Apr/2026 16:24:11] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 16:24:11,891  INFO  127.0.0.1 - - [02/Apr/2026 16:24:11] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-02 16:24:14,337  INFO  127.0.0.1 - - [02/Apr/2026 16:24:14] "[36mGET /pdf/Invoice1246615.pdf HTTP/1.1[0m" 304 -
+2026-04-02 16:24:14,512  INFO  127.0.0.1 - - [02/Apr/2026 16:24:14] "POST /api/parse HTTP/1.1" 200 -
+2026-04-02 16:24:14,671  INFO  127.0.0.1 - - [02/Apr/2026 16:24:14] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 16:43:48,766  INFO  [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5050
+2026-04-02 16:43:48,766  INFO  [33mPress CTRL+C to quit[0m
+2026-04-02 16:43:48,768  INFO   * Restarting with stat
+2026-04-02 16:43:49,411  WARNING   * Debugger is active!
+2026-04-02 16:43:49,415  INFO   * Debugger PIN: 900-531-219
+2026-04-02 16:43:51,869  INFO  127.0.0.1 - - [02/Apr/2026 16:43:51] "GET / HTTP/1.1" 200 -
+2026-04-02 16:43:52,428  INFO  127.0.0.1 - - [02/Apr/2026 16:43:52] "GET /api/coa HTTP/1.1" 200 -
+2026-04-02 16:43:52,668  INFO  127.0.0.1 - - [02/Apr/2026 16:43:52] "GET /api/invoices?queue=invoices HTTP/1.1" 200 -
+2026-04-02 16:43:53,456  INFO  127.0.0.1 - - [02/Apr/2026 16:43:53] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-02 16:43:55,369  INFO  127.0.0.1 - - [02/Apr/2026 16:43:55] "GET /api/recipes HTTP/1.1" 200 -
+2026-04-02 16:44:43,634  INFO  127.0.0.1 - - [02/Apr/2026 16:44:43] "[35m[1mPOST /api/coa/upload HTTP/1.1[0m" 500 -
